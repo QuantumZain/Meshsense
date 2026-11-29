@@ -1,5 +1,9 @@
 # MeshSense dashboard
 
+**NOTE: Since I have no access to the LoRa nodes I could not test the migration of BLE onto this dashboard so please let me know if anything is broken so I can go back to fix it.**
+Also, a tested and working BLE implementation is available here: [ADDLINK LATER], it is basically the minimum code needed to connect to a node as a gateway, obtain readings and plot them live.  
+---
+
 Desktop dashboard for the Heltec WiFi LoRa 32 V3 sensor nodes running the ADCUplink Meshtastic module
 (SEN66 air quality, SHT31 temp/humidity, propane over Modbus). Replaces meshy.py + liveplot.py.
 
